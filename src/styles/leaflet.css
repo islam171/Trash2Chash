@@ -1,0 +1,24 @@
+/* Leaflet CSS */
+@import 'leaflet/dist/leaflet.css';
+
+/* Custom marker styles */
+.custom-marker-icon {
+  background-color: #16a34a;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.leaflet-popup-content {
+  margin: 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.leaflet-container {
+  font-family: system-ui, -apple-system, sans-serif;
+}
